@@ -7,7 +7,6 @@ Core maintainer of **OpenAgent**, an open-source AI assistant platform.
 I help maintain:
 
 - [OpenAgent](https://github.com/the-open-agent/openagent): the main project, as top contributor and repository admin
-- [casdoor-website](https://github.com/casdoor/casdoor-website)
 - [casibase-website](https://github.com/casibase/casibase-website)
 
 Project website: [openagentai.org](https://openagentai.org)
